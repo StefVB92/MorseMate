@@ -11,6 +11,7 @@ Vastgelegd op 14 december 2026 op verzoek van de gebruiker. De ideeën zijn opge
 | I05 | Challenge Mode | Oefenen tegen de klok met scores en statistieken; persoonlijke records als mogelijke verfijning. | Idee |
 | I06 | Flashlight | Ingevoerde morsecode via de zaklamp uitzenden, afhankelijk van toestel- en browserondersteuning. | Idee; haalbaarheid te onderzoeken. |
 | I07 | Text to Morse | Gewone tekst naar morsecode omzetten. Mogelijke scope: letters, cijfers en ondersteunde leestekens, visuele weergave en kopiëren, afspelen met instelbare snelheid, actieve letter en morseschema laten oplichten, keuze tussen geluid of zaklamp (I06), met beide tegelijk en uitsluitend visuele weergave als voorgestelde aanvullende modi; afspelen/stoppen en instelbare snelheid. Gezamenlijke ontwikkeling I06/I07 voorgesteld, afhankelijk van platformondersteuning. | Idee; concrete scope nog te bespreken. |
+| I08 | Morse Decoder | Werkelijke morseberichten uit de omgeving vastleggen via microfoon (Audio Decoder) of camera (Optical Decoder) en naar tekst decoderen. Voorgestelde scope: live herkenning, automatische seinsnelheid, instelbare gevoeligheid, weergave van morse en tekst, kopiëren en eventueel bewaren, decoderen van bestaande audio- en videobestanden. Samenwerking met I06/I07 voor communicatie tussen toestellen. | Idee; concrete scope, platformondersteuning, toestemmingen en betrouwbaarheid nog te onderzoeken. |
 
 ## Werkafspraken
 

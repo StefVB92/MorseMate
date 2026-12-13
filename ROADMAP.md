@@ -10,7 +10,7 @@ Vastgelegd op 14 december 2026 op verzoek van de gebruiker. De ideeën zijn opge
 | I04 | Sound & Haptics | Instelbaar geluid en toonhoogte, trilling bij indrukken. | Geluid en toonhoogte aanwezig; haptics nog idee, platformondersteuning te onderzoeken. |
 | I05 | Challenge Mode | Oefenen tegen de klok met scores en statistieken; persoonlijke records als mogelijke verfijning. | Idee |
 | I06 | Flashlight | Ingevoerde morsecode via de zaklamp uitzenden, afhankelijk van toestel- en browserondersteuning. | Idee; haalbaarheid te onderzoeken. |
-| I07 | Text to Morse | Gewone tekst naar morsecode omzetten. Mogelijke scope: letters, cijfers en ondersteunde leestekens, visuele weergave en kopiëren, afspelen met instelbare snelheid, actieve letter en morseschema laten oplichten, later koppelen aan I06. | Idee; concrete scope nog te bespreken. |
+| I07 | Text to Morse | Gewone tekst naar morsecode omzetten. Mogelijke scope: letters, cijfers en ondersteunde leestekens, visuele weergave en kopiëren, afspelen met instelbare snelheid, actieve letter en morseschema laten oplichten, keuze tussen geluid of zaklamp (I06), met beide tegelijk en uitsluitend visuele weergave als voorgestelde aanvullende modi; afspelen/stoppen en instelbare snelheid. Gezamenlijke ontwikkeling I06/I07 voorgesteld, afhankelijk van platformondersteuning. | Idee; concrete scope nog te bespreken. |
 
 ## Werkafspraken
 
